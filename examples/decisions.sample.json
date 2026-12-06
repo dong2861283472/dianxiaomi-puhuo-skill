@@ -1,0 +1,6 @@
+{
+  "_comment": "示例骨架。真实骨架由 engine/_judge/gate_init.mjs 生成，category.action 与 choices.attr.applyCat 必须一致（switch↔true、keep↔false）。",
+  "category": {
+    "action": "keep"
+  }
+}

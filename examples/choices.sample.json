@@ -1,0 +1,25 @@
+{
+  "_comment": "示例：choices.json 是每单唯一需要填的数据文件。字段语义见 references/data-layer.md。",
+  "title": "Women's Hooded Zip Up Sweatshirt Fleece Lined Long Sleeve Casual Top",
+  "cnName": "女式连帽拉链卫衣",
+  "chartValues": {
+    "胸围": [104, 108, 112, 116, 120],
+    "衣长": [62, 64, 66, 68, 70],
+    "袖长": [58, 59, 60, 61, 62]
+  },
+  "sizes": ["S", "M", "L", "XL", "2XL"],
+  "colors": ["黑色", "灰色", "燕麦色"],
+  "weight": 520,
+  "className": "女上装",
+  "attr": {
+    "catHint": "女式卫衣",
+    "applyCat": false,
+    "presetVars": {
+      "织造方式": "梭织",
+      "领型": "连帽",
+      "季节": "春/秋",
+      "面料": "中弹",
+      "细节": "拉链"
+    }
+  }
+}
