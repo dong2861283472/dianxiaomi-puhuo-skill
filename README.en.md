@@ -6,6 +6,12 @@
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey.svg)
 ![Node](https://img.shields.io/badge/node-%E2%89%A518-brightgreen.svg)
 
+## December 29, 2026 update
+
+The [updated skill](SKILL.md) covers semi-managed and fully managed single listings, Playwriter shop identity checks, semi-managed batch handoff, and scheduled publishing status checks. Running the commands requires a separately deployed listing engine. See the [handoff guide](references/delivery.md).
+
+The rest of this README describes the original semi-managed workflow and its design. Use the updated skill for current browser bindings, modes, and commands.
+
 ## What this is
 
 A **specification layer** that turns a human listing procedure into something an AI agent can execute safely — routing tables, hard gates, and written decision criteria. It is not a crawler bundle and not a SaaS product.
